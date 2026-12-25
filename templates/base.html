@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}SafeRoute AI{% endblock %}</title><link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}"></head>
+<body><div class="app-shell"><aside class="sidebar"><a class="brand" href="/"><span class="brand-icon">✦</span><span>SafeRoute <b>AI</b><small>ACCIDENT RESPONSE SYSTEM</small></span></a>
+<nav><a href="/" class="{{ 'active' if request.path=='/' else '' }}">▦ <span>Overview</span></a><a href="/history" class="{{ 'active' if request.path=='/history' else '' }}">◷ <span>Incident history</span></a><a href="/hotspots" class="{{ 'active' if request.path=='/hotspots' else '' }}">⌖ <span>Location analytics</span></a><a href="/learn" class="{{ 'active' if request.path=='/learn' else '' }}">⌘ <span>AI & hardware</span></a></nav>
+<div class="side-bottom"><div class="secure-dot"></div><span>LOCAL DEMONSTRATION<br><small>Educational prototype</small></span></div></aside>
+<main class="main"><header class="topbar"><div><span class="eyebrow">INTELLIGENT MOBILITY / SAFETY</span><h1>{% block heading %}System overview{% endblock %}</h1></div><div class="top-actions"><span class="live-pill"><i></i> SYSTEM READY</span><span class="avatar">SR</span></div></header>{% block content %}{% endblock %}
+<footer>SAFEROUTE AI <span>•</span> Classroom prototype — not a certified emergency device</footer></main></div>{% block scripts %}{% endblock %}</body></html>
